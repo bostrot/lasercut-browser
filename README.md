@@ -66,6 +66,9 @@ The server binds to 127.0.0.1 only and rejects non-localhost `Host` headers.
 
 Requires: Rust, and optionally `brew install ghostscript` for EPS/PDF/AI previews.
 
+## Chat
+Questions or ideas? Join the Matrix room for all bostrot projects: [#bostrot:matrix.aachen.dev](https://matrix.to/#/#bostrot:matrix.aachen.dev). Please report bugs as issues.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
